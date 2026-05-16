@@ -1,0 +1,101 @@
+product_id,product_name,category,vendor_id,cost_price,selling_price
+1,Product_1,Office Supplies,19,298.42,501.52
+2,Product_2,Furniture,10,136.53,156.83
+3,Product_3,Electronics,13,493.35,838.06
+4,Product_4,Office Supplies,6,175.09,270.51
+5,Product_5,Office Supplies,3,216.58,270.0
+6,Product_6,Furniture,6,324.11,395.35
+7,Product_7,Furniture,11,258.02,332.58
+8,Product_8,Furniture,2,429.28,705.39
+9,Product_9,Electronics,7,412.27,569.27
+10,Product_10,Office Supplies,7,460.91,689.99
+11,Product_11,Clothing,5,344.95,474.98
+12,Product_12,Office Supplies,19,169.2,215.33
+13,Product_13,Office Supplies,8,242.8,366.26
+14,Product_14,Clothing,3,498.8,596.98
+15,Product_15,Furniture,6,390.1,664.25
+16,Product_16,Electronics,13,406.44,567.19
+17,Product_17,Office Supplies,18,221.73,398.51
+18,Product_18,Electronics,18,437.35,484.6
+19,Product_19,Office Supplies,4,387.9,635.39
+20,Product_20,Electronics,9,182.08,220.45
+21,Product_21,Electronics,10,487.35,796.02
+22,Product_22,Furniture,5,428.75,623.99
+23,Product_23,Electronics,20,218.26,264.77
+24,Product_24,Office Supplies,10,195.87,218.13
+25,Product_25,Electronics,3,157.75,200.12
+26,Product_26,Furniture,5,379.36,633.99
+27,Product_27,Furniture,9,346.89,611.5
+28,Product_28,Furniture,18,287.45,438.25
+29,Product_29,Office Supplies,13,389.87,617.13
+30,Product_30,Clothing,17,497.82,774.07
+31,Product_31,Electronics,11,253.17,322.42
+32,Product_32,Furniture,1,59.47,88.48
+33,Product_33,Furniture,3,81.95,126.35
+34,Product_34,Electronics,17,457.44,778.45
+35,Product_35,Furniture,18,157.1,246.38
+36,Product_36,Clothing,8,109.54,192.23
+37,Product_37,Furniture,4,403.08,671.23
+38,Product_38,Clothing,14,93.62,131.23
+39,Product_39,Electronics,2,260.16,418.95
+40,Product_40,Electronics,8,231.18,309.21
+41,Product_41,Furniture,14,136.22,200.98
+42,Product_42,Electronics,15,132.57,188.76
+43,Product_43,Electronics,2,413.61,702.8
+44,Product_44,Electronics,3,343.47,507.79
+45,Product_45,Furniture,14,466.87,790.92
+46,Product_46,Clothing,2,268.54,335.57
+47,Product_47,Clothing,9,124.09,136.69
+48,Product_48,Office Supplies,14,466.93,770.24
+49,Product_49,Clothing,5,363.47,585.68
+50,Product_50,Electronics,19,135.45,169.64
+51,Product_51,Office Supplies,2,381.08,435.45
+52,Product_52,Furniture,2,72.56,104.03
+53,Product_53,Furniture,3,482.35,557.63
+54,Product_54,Furniture,13,317.77,499.74
+55,Product_55,Furniture,19,103.95,179.13
+56,Product_56,Clothing,19,317.53,486.95
+57,Product_57,Office Supplies,7,304.35,402.19
+58,Product_58,Office Supplies,13,351.38,463.8
+59,Product_59,Clothing,11,108.9,169.0
+60,Product_60,Electronics,15,468.06,821.45
+61,Product_61,Electronics,3,329.52,492.33
+62,Product_62,Furniture,12,291.94,424.52
+63,Product_63,Office Supplies,10,446.39,765.78
+64,Product_64,Office Supplies,20,120.99,203.7
+65,Product_65,Electronics,18,492.73,820.38
+66,Product_66,Furniture,9,184.72,288.97
+67,Product_67,Furniture,9,101.94,119.77
+68,Product_68,Office Supplies,7,176.79,220.54
+69,Product_69,Clothing,9,359.37,609.86
+70,Product_70,Electronics,14,457.4,774.05
+71,Product_71,Office Supplies,5,423.21,478.59
+72,Product_72,Clothing,18,336.7,432.11
+73,Product_73,Electronics,3,367.55,548.62
+74,Product_74,Furniture,18,475.27,752.69
+75,Product_75,Furniture,14,66.21,89.94
+76,Product_76,Electronics,12,107.35,141.25
+77,Product_77,Electronics,12,144.53,184.23
+78,Product_78,Clothing,20,401.05,689.36
+79,Product_79,Furniture,6,387.26,676.94
+80,Product_80,Clothing,1,489.29,815.91
+81,Product_81,Clothing,8,130.71,228.37
+82,Product_82,Electronics,13,170.06,280.8
+83,Product_83,Furniture,7,442.48,752.67
+84,Product_84,Office Supplies,8,417.46,593.72
+85,Product_85,Clothing,11,150.32,234.8
+86,Product_86,Office Supplies,12,175.37,201.43
+87,Product_87,Office Supplies,1,338.67,467.29
+88,Product_88,Furniture,19,101.9,181.31
+89,Product_89,Electronics,20,483.14,621.23
+90,Product_90,Office Supplies,14,245.55,395.33
+91,Product_91,Clothing,19,322.79,470.63
+92,Product_92,Clothing,1,135.54,153.31
+93,Product_93,Furniture,12,283.96,472.67
+94,Product_94,Office Supplies,20,244.08,430.61
+95,Product_95,Office Supplies,17,191.26,323.92
+96,Product_96,Clothing,10,189.18,262.18
+97,Product_97,Clothing,6,299.49,369.66
+98,Product_98,Electronics,10,326.98,428.56
+99,Product_99,Office Supplies,15,179.11,250.92
+100,Product_100,Clothing,6,248.8,391.35
